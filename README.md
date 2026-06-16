@@ -1,3 +1,6 @@
+
+[update live](https://mehendihub.bytexl.live)
+
 ## Mehendi Hub – Overview
 
 **Mehendi Hub** is a web-based platform designed to showcase a variety of beautiful mehendi designs for different occasions. The website helps users explore traditional, bridal, Arabic, and modern mehendi patterns in one place. It provides an easy-to-use interface where visitors can browse designs, learn about mehendi styles, and choose designs according to their preferences.
