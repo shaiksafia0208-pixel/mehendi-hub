@@ -1,5 +1,5 @@
 
-[update live](https://mehendihub.bytexl.live)
+[updated live link](https://mehendihub.bytexl.live)
 
 ## Mehendi Hub – Overview
 
